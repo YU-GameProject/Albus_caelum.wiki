@@ -6,7 +6,7 @@ cloneとはGitHubで管理しているレポジトリを自分のローカルに
 ![1](http://i.gyazo.com/5751cea9661be361293a9563c3fb1d19.png)
 sshキーをコピーしたら以下のコマンドを実行します。
 
-`git clone 'コピーしたsshキー'`
+`git clone コピーしたsshキー`
 
 cloneが成功したら以降はcloneされたディレクトリ内で作業を行うことになります。
 
