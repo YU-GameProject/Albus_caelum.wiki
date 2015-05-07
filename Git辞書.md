@@ -53,7 +53,7 @@ Authorの上に書いているのがコミットログです。
 
 ![５](http://i.gyazo.com/02e45c042818757382c27154c4b33d59.png)
 
-が不要になったので最初のコミットまで戻す(first commitではreadme.txtが消えます)という状況を想定したとき
+が不要になったので最初のコミットまで戻す(first commitでは空のMain.cとMain.hのみが残ります)という状況を想定したとき
 
 `git reset --hard 2b7d164df5ce58fd27bb2e2684c2cb944e90c908`
 
