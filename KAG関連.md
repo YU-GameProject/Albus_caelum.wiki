@@ -42,7 +42,7 @@ Scripts.execStorage("scenario/kagtrig.tjs");
 赤く塗りつぶししたレイヤも消したい場合以下のようにすればよい  
 ```
 lay.onClick = function(x, y){　　
-    kag.trigger("pkfire");　　
+    kag.trigger("tjstrig");　　
     invalidate lay;　　
 };
 ```
