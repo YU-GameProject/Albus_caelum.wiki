@@ -37,7 +37,7 @@ Scripts.execStorage("scenario/kagtrig.tjs");
   
 これでKAGの制御を止めてTJSで制御ができるようになる.(試しに赤部分をクリックする前後でメッセージ部分を右クリックして動作を比較してみるとよい)　　
 赤く塗りつぶされた部分をクリックするとkag.trigger("tjstrig")が実行され,[waittrig]タグで停止した部分からKAGのスクリプトが再開される.  
-%%※kag.current.parentはウインドウのプライマリレイヤだとおもわれる。 %%  
+~~※kag.current.parentはウインドウのプライマリレイヤだとおもわれる。~~   
 よくよく考えたら```kag.primaryLayer```のほうがよかった
  
 赤く塗りつぶししたレイヤも消したい場合以下のようにすればよい  
