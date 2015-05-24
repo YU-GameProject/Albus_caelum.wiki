@@ -1,1 +1,44 @@
 吉里吉里とTJSのあれこれ
+## Layerクラスは相対座標しか扱えない
+Layerクラスで扱う座標はすべて親レイヤや自レイヤの相対座標を使用しているため, ウインドウ上での絶対座標が必要な時は自レイヤーからプライマリレイヤまでのすべての祖先レイヤーの左上端部の相対座標が必要になります.  
+以下Layerクラスの座標が関係しそうなメンバ一覧のメモ
+* Layer.affineBlend()  
+* Layer.affineCopy()  
+* Layer.affinePile()  
+* Layer.blendRect()  
+* Layer.colorRect()  
+* Layer.copyRect()  
+* Layer.drawText()  
+* Layer.fillRect()  
+* Layer.getLayerAt()  
+* Layer.getMainPixel()  
+* Layer.getMaskPixel()  
+* Layer.getProvincePixel()  
+* Layer.operateAffine()  
+* Layer.operateRect()  
+* Layer.operateStretch()  
+* Layer.pileRect()  
+* Layer.piledCopy()  
+* Layer.setAttentionPos()  
+* Layer.setClip()  
+* Layer.setCursorPos()  
+* Layer.setImagePos()  
+* Layer.setImageSize()  
+* Layer.setMainPixel()  
+* Layer.setMaskPixel()  
+* Layer.setPos()  
+* Layer.setProvincePixel()  
+* Layer.stretchBlend()  
+* Layer.stretchCopy()  
+* Layer.stretchPile()  
+  
+* Layer.attentionLeft  
+* Layer.attentionTop  
+* Layer.clipLeft  
+* Layer.clipTop  
+* Layer.cursorX  
+* Layer.cursorY  
+* Layer.imageLeft  
+* Layer.imageTop  
+* Layer.left  
+* Layer.top  
