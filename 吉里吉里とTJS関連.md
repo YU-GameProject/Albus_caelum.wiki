@@ -44,3 +44,7 @@ Layerクラスで扱う座標はすべて親レイヤや自レイヤの相対座
 * Layer.imageTop  
 * Layer.left  
 * Layer.top  
+
+## Layerクラスでレイヤーをの描画をクリアするには
+画面をまっさらにしたい場合colorRect()メソッドを用いればいい. opa=-255と指定すれば指定範囲が透明になる。
+lay.colorRect(0, 0, 9999, 9999, 0x000000, -255);
